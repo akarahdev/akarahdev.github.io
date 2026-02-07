@@ -1,0 +1,23 @@
+collections:
+  docs:
+    output: true
+  posts:
+    output: true
+    sort_by: date
+
+exclude:
+  - .sass-cache/
+  - .jekyll-cache/
+  - gemfiles/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+
+markdown: kramdown
+
+domain: akarah.net
+url: "https://akarah.net"

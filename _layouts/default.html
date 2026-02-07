@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/default.min.css">
+    <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/code.css' | relative_url }}">
+</head>
+<body>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/go.min.js"></script>
+
+    <nav>
+        <h4>Categories</h4>
+        <a href="{{ '/' | relative_url }}">Home</a><br>
+        <a href="{{ '/docs/' | relative_url }}">Docs</a><br>
+        <a href="{{ '/blog/' | relative_url }}">Blog</a><br>
+
+        {% if page.collection %}
+            <h4>{{ page.collection | capitalize }}</h4>
+            {% for page in site[page.collection] %}
+                <a href="{{ page.url }}">{{ page.title }}</a><br>
+            {% endfor %}
+        {% endif %}
+    </nav>
+    <div class="content">
+        {{ content }}
+    </div>
+
+    <script>hljs.highlightAll();</script>
+</body>
+</html>
