@@ -3,7 +3,6 @@ layout: home
 ---
 
 Welcome to `akarah.dev`!
-tstststs
 
 {% for post in site.posts %}
 
